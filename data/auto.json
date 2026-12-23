@@ -1,9 +1,9 @@
 {
-    "actualizado":  "2026-12-22",
+    "actualizado":  "2026-12-23",
     "marcas":  {
                    "honda":  {
                                  "ok":  true,
-                                 "revisado":  "2026-12-22",
+                                 "revisado":  "2026-12-23",
                                  "error":  null,
                                  "modelos":  [
                                                  {
@@ -587,7 +587,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-22",
+                                                     "revisada":  "2026-12-23",
                                                      "auto":  true
                                                  },
                                                  {
@@ -607,7 +607,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-22",
+                                                     "revisada":  "2026-12-23",
                                                      "auto":  true
                                                  },
                                                  {
@@ -627,7 +627,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-22",
+                                                     "revisada":  "2026-12-23",
                                                      "auto":  true
                                                  },
                                                  {
@@ -646,7 +646,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-22",
+                                                     "revisada":  "2026-12-23",
                                                      "auto":  true
                                                  },
                                                  {
@@ -665,7 +665,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-22",
+                                                     "revisada":  "2026-12-23",
                                                      "auto":  true
                                                  },
                                                  {
@@ -684,7 +684,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-22",
+                                                     "revisada":  "2026-12-23",
                                                      "auto":  true
                                                  },
                                                  {
@@ -702,7 +702,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-22",
+                                                     "revisada":  "2026-12-23",
                                                      "auto":  true
                                                  },
                                                  {
@@ -722,7 +722,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-22",
+                                                     "revisada":  "2026-12-23",
                                                      "auto":  true
                                                  },
                                                  {
@@ -742,7 +742,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-22",
+                                                     "revisada":  "2026-12-23",
                                                      "auto":  true
                                                  },
                                                  {
@@ -762,14 +762,14 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-22",
+                                                     "revisada":  "2026-12-23",
                                                      "auto":  true
                                                  }
                                              ]
                              },
                    "kawasaki":  {
                                     "ok":  true,
-                                    "revisado":  "2026-12-22",
+                                    "revisado":  "2026-12-23",
                                     "error":  null,
                                     "modelos":  [
                                                     {
@@ -1313,7 +1313,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/eliminator-500-2025",
-                                                        "revisada":  "2026-12-22",
+                                                        "revisada":  "2026-12-23",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1331,7 +1331,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/kle-500-2026",
-                                                        "revisada":  "2026-12-22",
+                                                        "revisada":  "2026-12-23",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1349,7 +1349,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/ninja-7-hybrid-2024",
-                                                        "revisada":  "2026-12-22",
+                                                        "revisada":  "2026-12-23",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1367,7 +1367,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/versys-1100-se-2025",
-                                                        "revisada":  "2026-12-22",
+                                                        "revisada":  "2026-12-23",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1385,7 +1385,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/z-1100-se-2026",
-                                                        "revisada":  "2026-12-22",
+                                                        "revisada":  "2026-12-23",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1403,7 +1403,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/z-650s-2026",
-                                                        "revisada":  "2026-12-22",
+                                                        "revisada":  "2026-12-23",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1421,7 +1421,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/z-900-2025",
-                                                        "revisada":  "2026-12-22",
+                                                        "revisada":  "2026-12-23",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1439,14 +1439,14 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/z-900-a2-2025",
-                                                        "revisada":  "2026-12-22",
+                                                        "revisada":  "2026-12-23",
                                                         "auto":  true
                                                     }
                                                 ]
                                 },
                    "suzuki":  {
                                   "ok":  true,
-                                  "revisado":  "2026-12-22",
+                                  "revisado":  "2026-12-23",
                                   "error":  null,
                                   "modelos":  [
                                                   {
@@ -1753,7 +1753,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1770,7 +1770,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1787,7 +1787,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1805,7 +1805,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1822,7 +1822,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1839,7 +1839,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1856,7 +1856,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1874,7 +1874,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1891,7 +1891,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1908,7 +1908,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1925,7 +1925,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1942,7 +1942,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1959,7 +1959,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1976,7 +1976,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1993,7 +1993,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -2010,7 +2010,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   },
                                                   {
@@ -2027,14 +2027,14 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-22",
+                                                      "revisada":  "2026-12-23",
                                                       "auto":  true
                                                   }
                                               ]
                               },
                    "ktm":  {
                                "ok":  true,
-                               "revisado":  "2026-12-22",
+                               "revisado":  "2026-12-23",
                                "error":  null,
                                "modelos":  [
                                                {
@@ -2431,7 +2431,7 @@
                                                    "hasta":  "",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://www.ktm.com/es-es/models/dual-sport/2026-ktm-125-enduror.html",
-                                                   "revisada":  "2026-12-22",
+                                                   "revisada":  "2026-12-23",
                                                    "auto":  true
                                                },
                                                {
@@ -2448,14 +2448,14 @@
                                                    "hasta":  "",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://www.ktm.com/es-es/models/supermoto/2026-ktm-125-smcr.html",
-                                                   "revisada":  "2026-12-22",
+                                                   "revisada":  "2026-12-23",
                                                    "auto":  true
                                                }
                                            ]
                            },
                    "bmw":  {
                                "ok":  true,
-                               "revisado":  "2026-12-22",
+                               "revisado":  "2026-12-23",
                                "error":  null,
                                "modelos":  [
                                                {
@@ -2657,24 +2657,6 @@
                                                    "desde":  "2026-10-16"
                                                },
                                                {
-                                                   "id":  "bmw-auto-r18",
-                                                   "marca":  "bmw",
-                                                   "modelo":  "R 18",
-                                                   "tipo":  "Retro",
-                                                   "cc":  null,
-                                                   "cv":  null,
-                                                   "nm":  null,
-                                                   "peso":  null,
-                                                   "asiento":  null,
-                                                   "deposito":  null,
-                                                   "carnet":  "A",
-                                                   "precio":  19990,
-                                                   "precioOk":  true,
-                                                   "url":  "https://promociones.bmw-motorrad.es/motos-scooters/r-18",
-                                                   "auto":  true,
-                                                   "desde":  "2026-10-16"
-                                               },
-                                               {
                                                    "id":  "bmw-auto-r1300rt",
                                                    "marca":  "bmw",
                                                    "modelo":  "R 1300 RT",
@@ -2853,7 +2835,7 @@
                                                    "hasta":  "2026-12-31",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://promociones.bmw-motorrad.es/motos-scooters/f-900-r",
-                                                   "revisada":  "2026-12-22",
+                                                   "revisada":  "2026-12-23",
                                                    "auto":  true
                                                },
                                                {
@@ -2871,29 +2853,11 @@
                                                    "hasta":  "2026-12-31",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://promociones.bmw-motorrad.es/motos-scooters/f-900-xr",
-                                                   "revisada":  "2026-12-22",
+                                                   "revisada":  "2026-12-23",
                                                    "auto":  true
                                                },
                                                {
-                                                   "id":  "bmw-auto-3-auto-r18",
-                                                   "modelo":  "bmw-auto-r18",
-                                                   "campana":  "Precio al contado",
-                                                   "descuento":  7912,
-                                                   "precioOferta":  12078,
-                                                   "cuota":  null,
-                                                   "regalo":  null,
-                                                   "extras":  [
-                                                                  "Precio al contado, sin matriculación ni pre-entrega",
-                                                                  "O desde 99 €/mes con BMW Bank"
-                                                              ],
-                                                   "hasta":  "2026-12-31",
-                                                   "estado":  "confirmada",
-                                                   "enlace":  "https://promociones.bmw-motorrad.es/motos-scooters/r-18",
-                                                   "revisada":  "2026-12-22",
-                                                   "auto":  true
-                                               },
-                                               {
-                                                   "id":  "bmw-auto-4-auto-r18classic",
+                                                   "id":  "bmw-auto-3-auto-r18classic",
                                                    "modelo":  "bmw-auto-r18classic",
                                                    "campana":  "Precio al contado",
                                                    "descuento":  7390,
@@ -2907,11 +2871,11 @@
                                                    "hasta":  "2026-12-31",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://promociones.bmw-motorrad.es/motos-scooters/r-18-classic",
-                                                   "revisada":  "2026-12-22",
+                                                   "revisada":  "2026-12-23",
                                                    "auto":  true
                                                },
                                                {
-                                                   "id":  "bmw-auto-5-auto-r18b",
+                                                   "id":  "bmw-auto-4-auto-r18b",
                                                    "modelo":  "bmw-auto-r18b",
                                                    "campana":  "Precio al contado",
                                                    "descuento":  7882,
@@ -2925,11 +2889,11 @@
                                                    "hasta":  "2026-12-31",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://promociones.bmw-motorrad.es/motos-scooters/r-18-b",
-                                                   "revisada":  "2026-12-22",
+                                                   "revisada":  "2026-12-23",
                                                    "auto":  true
                                                },
                                                {
-                                                   "id":  "bmw-auto-6-auto-r18transcontinental",
+                                                   "id":  "bmw-auto-5-auto-r18transcontinental",
                                                    "modelo":  "bmw-auto-r18transcontinental",
                                                    "campana":  "Precio al contado",
                                                    "descuento":  9062,
@@ -2943,11 +2907,11 @@
                                                    "hasta":  "2026-12-31",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://promociones.bmw-motorrad.es/motos-scooters/r-18-transcontinental",
-                                                   "revisada":  "2026-12-22",
+                                                   "revisada":  "2026-12-23",
                                                    "auto":  true
                                                },
                                                {
-                                                   "id":  "bmw-auto-7-auto-r18roctane",
+                                                   "id":  "bmw-auto-6-auto-r18roctane",
                                                    "modelo":  "bmw-auto-r18roctane",
                                                    "campana":  "Precio al contado",
                                                    "descuento":  8042,
@@ -2961,14 +2925,14 @@
                                                    "hasta":  "2026-12-31",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://promociones.bmw-motorrad.es/motos-scooters/r-18-roctane",
-                                                   "revisada":  "2026-12-22",
+                                                   "revisada":  "2026-12-23",
                                                    "auto":  true
                                                }
                                            ]
                            },
                    "triumph":  {
                                    "ok":  true,
-                                   "revisado":  "2026-12-22",
+                                   "revisado":  "2026-12-23",
                                    "error":  null,
                                    "modelos":  [
                                                    {
@@ -3086,7 +3050,7 @@
                                },
                    "harley":  {
                                   "ok":  true,
-                                  "revisado":  "2026-12-22",
+                                  "revisado":  "2026-12-23",
                                   "error":  null,
                                   "modelos":  [
                                                   {
@@ -3420,7 +3384,7 @@
                               },
                    "royalenfield":  {
                                         "ok":  true,
-                                        "revisado":  "2026-12-22",
+                                        "revisado":  "2026-12-23",
                                         "error":  null,
                                         "modelos":  [
                                                         {

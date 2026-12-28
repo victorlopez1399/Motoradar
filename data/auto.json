@@ -1,9 +1,9 @@
 {
-    "actualizado":  "2026-12-27",
+    "actualizado":  "2026-12-28",
     "marcas":  {
                    "honda":  {
                                  "ok":  true,
-                                 "revisado":  "2026-12-27",
+                                 "revisado":  "2026-12-28",
                                  "error":  null,
                                  "modelos":  [
                                                  {
@@ -587,7 +587,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-27",
+                                                     "revisada":  "2026-12-28",
                                                      "auto":  true
                                                  },
                                                  {
@@ -607,7 +607,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-27",
+                                                     "revisada":  "2026-12-28",
                                                      "auto":  true
                                                  },
                                                  {
@@ -627,7 +627,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-27",
+                                                     "revisada":  "2026-12-28",
                                                      "auto":  true
                                                  },
                                                  {
@@ -646,7 +646,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-27",
+                                                     "revisada":  "2026-12-28",
                                                      "auto":  true
                                                  },
                                                  {
@@ -665,7 +665,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-27",
+                                                     "revisada":  "2026-12-28",
                                                      "auto":  true
                                                  },
                                                  {
@@ -684,7 +684,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-27",
+                                                     "revisada":  "2026-12-28",
                                                      "auto":  true
                                                  },
                                                  {
@@ -702,7 +702,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-27",
+                                                     "revisada":  "2026-12-28",
                                                      "auto":  true
                                                  },
                                                  {
@@ -722,7 +722,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-27",
+                                                     "revisada":  "2026-12-28",
                                                      "auto":  true
                                                  },
                                                  {
@@ -742,7 +742,7 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-27",
+                                                     "revisada":  "2026-12-28",
                                                      "auto":  true
                                                  },
                                                  {
@@ -762,14 +762,14 @@
                                                      "hasta":  "2026-12-31",
                                                      "estado":  "confirmada",
                                                      "enlace":  "https://www.honda.es/motorcycles/range/offers/ofertas-honda.html",
-                                                     "revisada":  "2026-12-27",
+                                                     "revisada":  "2026-12-28",
                                                      "auto":  true
                                                  }
                                              ]
                              },
                    "kawasaki":  {
                                     "ok":  true,
-                                    "revisado":  "2026-12-27",
+                                    "revisado":  "2026-12-28",
                                     "error":  null,
                                     "modelos":  [
                                                     {
@@ -1313,7 +1313,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/eliminator-500-2025",
-                                                        "revisada":  "2026-12-27",
+                                                        "revisada":  "2026-12-28",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1331,7 +1331,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/kle-500-2026",
-                                                        "revisada":  "2026-12-27",
+                                                        "revisada":  "2026-12-28",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1349,7 +1349,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/ninja-7-hybrid-2024",
-                                                        "revisada":  "2026-12-27",
+                                                        "revisada":  "2026-12-28",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1367,7 +1367,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/versys-1100-se-2025",
-                                                        "revisada":  "2026-12-27",
+                                                        "revisada":  "2026-12-28",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1385,7 +1385,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/z-1100-se-2026",
-                                                        "revisada":  "2026-12-27",
+                                                        "revisada":  "2026-12-28",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1403,7 +1403,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/z-650s-2026",
-                                                        "revisada":  "2026-12-27",
+                                                        "revisada":  "2026-12-28",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1421,7 +1421,7 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/z-900-2025",
-                                                        "revisada":  "2026-12-27",
+                                                        "revisada":  "2026-12-28",
                                                         "auto":  true
                                                     },
                                                     {
@@ -1439,14 +1439,14 @@
                                                         "hasta":  "2026-12-31",
                                                         "estado":  "confirmada",
                                                         "enlace":  "https://kawa-go.kawasaki.es/modelo/z-900-a2-2025",
-                                                        "revisada":  "2026-12-27",
+                                                        "revisada":  "2026-12-28",
                                                         "auto":  true
                                                     }
                                                 ]
                                 },
                    "suzuki":  {
                                   "ok":  true,
-                                  "revisado":  "2026-12-27",
+                                  "revisado":  "2026-12-28",
                                   "error":  null,
                                   "modelos":  [
                                                   {
@@ -1753,7 +1753,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
+                                                      "revisada":  "2026-12-28",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1770,7 +1770,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
+                                                      "revisada":  "2026-12-28",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1787,7 +1787,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
+                                                      "revisada":  "2026-12-28",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1805,28 +1805,11 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
+                                                      "revisada":  "2026-12-28",
                                                       "auto":  true
                                                   },
                                                   {
-                                                      "id":  "suzuki-auto-5-auto-vstrom800tech",
-                                                      "modelo":  "suzuki-auto-vstrom800tech",
-                                                      "campana":  "Promoción Suzuki",
-                                                      "descuento":  1500,
-                                                      "precioOferta":  8499,
-                                                      "cuota":  null,
-                                                      "regalo":  null,
-                                                      "extras":  [
-                                                                     "Unidades 2026"
-                                                                 ],
-                                                      "hasta":  "",
-                                                      "estado":  "confirmada",
-                                                      "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
-                                                      "auto":  true
-                                                  },
-                                                  {
-                                                      "id":  "suzuki-auto-6-auto-gsxs1000gx",
+                                                      "id":  "suzuki-auto-5-auto-gsxs1000gx",
                                                       "modelo":  "suzuki-auto-gsxs1000gx",
                                                       "campana":  "Promoción Suzuki",
                                                       "descuento":  3005,
@@ -1839,7 +1822,24 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
+                                                      "revisada":  "2026-12-28",
+                                                      "auto":  true
+                                                  },
+                                                  {
+                                                      "id":  "suzuki-auto-6-auto-vstrom800tech",
+                                                      "modelo":  "suzuki-auto-vstrom800tech",
+                                                      "campana":  "Promoción Suzuki",
+                                                      "descuento":  1500,
+                                                      "precioOferta":  8499,
+                                                      "cuota":  null,
+                                                      "regalo":  null,
+                                                      "extras":  [
+                                                                     "Unidades 2026"
+                                                                 ],
+                                                      "hasta":  "",
+                                                      "estado":  "confirmada",
+                                                      "enlace":  "https://moto.suzuki.es/promociones",
+                                                      "revisada":  "2026-12-28",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1856,7 +1856,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
+                                                      "revisada":  "2026-12-28",
                                                       "auto":  true
                                                   },
                                                   {
@@ -1874,28 +1874,11 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
+                                                      "revisada":  "2026-12-28",
                                                       "auto":  true
                                                   },
                                                   {
-                                                      "id":  "suzuki-auto-9-gsxs1000",
-                                                      "modelo":  "suzuki-gsxs1000",
-                                                      "campana":  "Promoción Suzuki",
-                                                      "descuento":  1000,
-                                                      "precioOferta":  12499,
-                                                      "cuota":  null,
-                                                      "regalo":  null,
-                                                      "extras":  [
-                                                                     "Unidades 2026"
-                                                                 ],
-                                                      "hasta":  "",
-                                                      "estado":  "confirmada",
-                                                      "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
-                                                      "auto":  true
-                                                  },
-                                                  {
-                                                      "id":  "suzuki-auto-10-gsx8s",
+                                                      "id":  "suzuki-auto-9-gsx8s",
                                                       "modelo":  "suzuki-gsx8s",
                                                       "campana":  "Promoción Suzuki",
                                                       "descuento":  500,
@@ -1908,28 +1891,11 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
+                                                      "revisada":  "2026-12-28",
                                                       "auto":  true
                                                   },
                                                   {
-                                                      "id":  "suzuki-auto-11-auto-gsx8tt",
-                                                      "modelo":  "suzuki-auto-gsx8tt",
-                                                      "campana":  "Promoción Suzuki",
-                                                      "descuento":  1000,
-                                                      "precioOferta":  9999,
-                                                      "cuota":  null,
-                                                      "regalo":  null,
-                                                      "extras":  [
-                                                                     "Unidades 2026"
-                                                                 ],
-                                                      "hasta":  "",
-                                                      "estado":  "confirmada",
-                                                      "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
-                                                      "auto":  true
-                                                  },
-                                                  {
-                                                      "id":  "suzuki-auto-12-auto-gsxs1000gt",
+                                                      "id":  "suzuki-auto-10-auto-gsxs1000gt",
                                                       "modelo":  "suzuki-auto-gsxs1000gt",
                                                       "campana":  "Promoción Suzuki",
                                                       "descuento":  3130,
@@ -1942,32 +1908,15 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
+                                                      "revisada":  "2026-12-28",
                                                       "auto":  true
                                                   },
                                                   {
-                                                      "id":  "suzuki-auto-13-gsx8r",
-                                                      "modelo":  "suzuki-gsx8r",
-                                                      "campana":  "Promoción Suzuki",
-                                                      "descuento":  2000,
-                                                      "precioOferta":  7999,
-                                                      "cuota":  null,
-                                                      "regalo":  null,
-                                                      "extras":  [
-                                                                     "Unidades 2026"
-                                                                 ],
-                                                      "hasta":  "",
-                                                      "estado":  "confirmada",
-                                                      "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
-                                                      "auto":  true
-                                                  },
-                                                  {
-                                                      "id":  "suzuki-auto-14-auto-drz4sm",
-                                                      "modelo":  "suzuki-auto-drz4sm",
+                                                      "id":  "suzuki-auto-11-gsxs1000",
+                                                      "modelo":  "suzuki-gsxs1000",
                                                       "campana":  "Promoción Suzuki",
                                                       "descuento":  1000,
-                                                      "precioOferta":  7999,
+                                                      "precioOferta":  12499,
                                                       "cuota":  null,
                                                       "regalo":  null,
                                                       "extras":  [
@@ -1976,11 +1925,11 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
+                                                      "revisada":  "2026-12-28",
                                                       "auto":  true
                                                   },
                                                   {
-                                                      "id":  "suzuki-auto-15-gsxs1000",
+                                                      "id":  "suzuki-auto-12-gsxs1000",
                                                       "modelo":  "suzuki-gsxs1000",
                                                       "campana":  "Promoción Suzuki",
                                                       "descuento":  2415,
@@ -1993,7 +1942,58 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
+                                                      "revisada":  "2026-12-28",
+                                                      "auto":  true
+                                                  },
+                                                  {
+                                                      "id":  "suzuki-auto-13-auto-gsx8tt",
+                                                      "modelo":  "suzuki-auto-gsx8tt",
+                                                      "campana":  "Promoción Suzuki",
+                                                      "descuento":  1000,
+                                                      "precioOferta":  9999,
+                                                      "cuota":  null,
+                                                      "regalo":  null,
+                                                      "extras":  [
+                                                                     "Unidades 2026"
+                                                                 ],
+                                                      "hasta":  "",
+                                                      "estado":  "confirmada",
+                                                      "enlace":  "https://moto.suzuki.es/promociones",
+                                                      "revisada":  "2026-12-28",
+                                                      "auto":  true
+                                                  },
+                                                  {
+                                                      "id":  "suzuki-auto-14-gsx8r",
+                                                      "modelo":  "suzuki-gsx8r",
+                                                      "campana":  "Promoción Suzuki",
+                                                      "descuento":  2000,
+                                                      "precioOferta":  7999,
+                                                      "cuota":  null,
+                                                      "regalo":  null,
+                                                      "extras":  [
+                                                                     "Unidades 2026"
+                                                                 ],
+                                                      "hasta":  "",
+                                                      "estado":  "confirmada",
+                                                      "enlace":  "https://moto.suzuki.es/promociones",
+                                                      "revisada":  "2026-12-28",
+                                                      "auto":  true
+                                                  },
+                                                  {
+                                                      "id":  "suzuki-auto-15-auto-drz4sm",
+                                                      "modelo":  "suzuki-auto-drz4sm",
+                                                      "campana":  "Promoción Suzuki",
+                                                      "descuento":  1000,
+                                                      "precioOferta":  7999,
+                                                      "cuota":  null,
+                                                      "regalo":  null,
+                                                      "extras":  [
+                                                                     "Unidades 2026"
+                                                                 ],
+                                                      "hasta":  "",
+                                                      "estado":  "confirmada",
+                                                      "enlace":  "https://moto.suzuki.es/promociones",
+                                                      "revisada":  "2026-12-28",
                                                       "auto":  true
                                                   },
                                                   {
@@ -2010,7 +2010,7 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
+                                                      "revisada":  "2026-12-28",
                                                       "auto":  true
                                                   },
                                                   {
@@ -2027,14 +2027,14 @@
                                                       "hasta":  "",
                                                       "estado":  "confirmada",
                                                       "enlace":  "https://moto.suzuki.es/promociones",
-                                                      "revisada":  "2026-12-27",
+                                                      "revisada":  "2026-12-28",
                                                       "auto":  true
                                                   }
                                               ]
                               },
                    "ktm":  {
                                "ok":  true,
-                               "revisado":  "2026-12-27",
+                               "revisado":  "2026-12-28",
                                "error":  null,
                                "modelos":  [
                                                {
@@ -2431,7 +2431,7 @@
                                                    "hasta":  "",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://www.ktm.com/es-es/models/dual-sport/2026-ktm-125-enduror.html",
-                                                   "revisada":  "2026-12-27",
+                                                   "revisada":  "2026-12-28",
                                                    "auto":  true
                                                },
                                                {
@@ -2448,14 +2448,14 @@
                                                    "hasta":  "",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://www.ktm.com/es-es/models/supermoto/2026-ktm-125-smcr.html",
-                                                   "revisada":  "2026-12-27",
+                                                   "revisada":  "2026-12-28",
                                                    "auto":  true
                                                }
                                            ]
                            },
                    "bmw":  {
                                "ok":  true,
-                               "revisado":  "2026-12-27",
+                               "revisado":  "2026-12-28",
                                "error":  null,
                                "modelos":  [
                                                {
@@ -2835,7 +2835,7 @@
                                                    "hasta":  "2026-12-31",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://promociones.bmw-motorrad.es/motos-scooters/f-900-r",
-                                                   "revisada":  "2026-12-27",
+                                                   "revisada":  "2026-12-28",
                                                    "auto":  true
                                                },
                                                {
@@ -2853,7 +2853,7 @@
                                                    "hasta":  "2026-12-31",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://promociones.bmw-motorrad.es/motos-scooters/f-900-xr",
-                                                   "revisada":  "2026-12-27",
+                                                   "revisada":  "2026-12-28",
                                                    "auto":  true
                                                },
                                                {
@@ -2871,7 +2871,7 @@
                                                    "hasta":  "2026-12-31",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://promociones.bmw-motorrad.es/motos-scooters/r-18-classic",
-                                                   "revisada":  "2026-12-27",
+                                                   "revisada":  "2026-12-28",
                                                    "auto":  true
                                                },
                                                {
@@ -2889,7 +2889,7 @@
                                                    "hasta":  "2026-12-31",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://promociones.bmw-motorrad.es/motos-scooters/r-18-b",
-                                                   "revisada":  "2026-12-27",
+                                                   "revisada":  "2026-12-28",
                                                    "auto":  true
                                                },
                                                {
@@ -2907,7 +2907,7 @@
                                                    "hasta":  "2026-12-31",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://promociones.bmw-motorrad.es/motos-scooters/r-18-transcontinental",
-                                                   "revisada":  "2026-12-27",
+                                                   "revisada":  "2026-12-28",
                                                    "auto":  true
                                                },
                                                {
@@ -2925,14 +2925,14 @@
                                                    "hasta":  "2026-12-31",
                                                    "estado":  "confirmada",
                                                    "enlace":  "https://promociones.bmw-motorrad.es/motos-scooters/r-18-roctane",
-                                                   "revisada":  "2026-12-27",
+                                                   "revisada":  "2026-12-28",
                                                    "auto":  true
                                                }
                                            ]
                            },
                    "triumph":  {
                                    "ok":  true,
-                                   "revisado":  "2026-12-27",
+                                   "revisado":  "2026-12-28",
                                    "error":  null,
                                    "modelos":  [
                                                    {
@@ -3050,7 +3050,7 @@
                                },
                    "harley":  {
                                   "ok":  true,
-                                  "revisado":  "2026-12-27",
+                                  "revisado":  "2026-12-28",
                                   "error":  null,
                                   "modelos":  [
                                                   {
@@ -3384,7 +3384,7 @@
                               },
                    "royalenfield":  {
                                         "ok":  true,
-                                        "revisado":  "2026-12-27",
+                                        "revisado":  "2026-12-28",
                                         "error":  null,
                                         "modelos":  [
                                                         {
